@@ -10,6 +10,8 @@ Lately I've been building local media workflows, from rendering and lyric alignm
 
 Fan-made companion site for Path of Exile 2 1.0 that goes with my YouTube and TikTok channel. It has an interactive passive tree planner with pan, zoom, node search, ascendancies and shareable links, plus a small wiki and a content plan for guides and builds. Plain static page in HTML, CSS and JavaScript, with a Python build step for the sprite sheets. Work in progress, tracked in public issues.
 
+**Live:** [noongard.github.io/exile-dispatch](https://noongard.github.io/exile-dispatch/)
+
 **Stack:** JavaScript, Canvas 2D, HTML, CSS, Python
 
 ## Featured Projects
